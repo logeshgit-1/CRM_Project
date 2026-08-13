@@ -1,0 +1,6 @@
+name,mobile,email,course,branch,source,status,priority,notes,followup_date,followup_time
+Logesh,9876543210,logesh@gmail.com,Python,Chennai,Website,New,High,Interested,2026-08-15,10:30
+Arun,9876543211,arun@gmail.com,Java,Chennai,Google,Contacted,Medium,Follow up,2026-08-16,11:00
+Priya,9876543212,priya@gmail.com,React,Madurai,Instagram,New,Low,New enquiry,2026-08-17,12:00
+Karthik,9876543213,karthik@gmail.com,Django,Coimbatore,Website,Interested,High,Call tomorrow,2026-08-18,14:00
+Divya,9876543214,divya@gmail.com,Python,Chennai,Referral,Converted,Medium,Converted lead,2026-08-19,15:30
